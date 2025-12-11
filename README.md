@@ -1,4 +1,4 @@
-# 🎙️ Thmanyah Podcasts
+# 🎙️ Thmanyah 
 
 A modern podcast discovery app built with SwiftUI + UIKit, demonstrating clean architecture and iOS best practices.
 
@@ -96,12 +96,12 @@ Thmanyah/
 
 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/thmanyah-podcasts.git
+git clone https://github.com/your-username/thmanyah.git
 ```
 
 2. Open the project
 ```bash
-cd thmanyah-podcasts
+cd thmanyah
 open Thmanyah.xcodeproj
 ```
 
@@ -133,8 +133,8 @@ open Thmanyah.xcodeproj
 
 ## 📱 Screenshots
 
-| Home | Search | Loading |
-|------|--------|---------|
+| Home | Search |
+|------|--------|
 | ![Home](Screenshots/home.png) | ![Search](Screenshots/search.png)|
 
 ---
