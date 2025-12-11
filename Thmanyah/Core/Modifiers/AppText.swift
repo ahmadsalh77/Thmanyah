@@ -9,7 +9,7 @@ import SwiftUI
 
 // MARK: - App Font Modifier
 struct AppFontModifier: ViewModifier {
-    let weight: Font.IBMPlexWeight
+    let weight: IBMPlexWeight
     let size: CGFloat
 
     func body(content: Content) -> some View {
@@ -20,7 +20,7 @@ struct AppFontModifier: ViewModifier {
 
 // MARK: - App Text Style Modifier
 struct AppTextStyleModifier: ViewModifier {
-    let weight: Font.IBMPlexWeight
+    let weight: IBMPlexWeight
     let size: CGFloat
     let color: Color
 
@@ -33,12 +33,8 @@ struct AppTextStyleModifier: ViewModifier {
 
 // MARK: - View Extension
 extension View {
-    func appFont(_ weight: Font.IBMPlexWeight = .regular, size: CGFloat = 14) -> some View {
-        modifier(AppFontModifier(weight: weight, size: size))
-    }
-
     func appTextStyle(
-        _ weight: Font.IBMPlexWeight = .regular,
+        _ weight: IBMPlexWeight = .regular,
         size: CGFloat = 14,
         color: Color = .primary
     ) -> some View {

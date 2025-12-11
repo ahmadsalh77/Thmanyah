@@ -8,7 +8,7 @@
 import Foundation
 
 enum ThmanyahAPI: Endpoint {
-    case home(page: Int = 1)
+    case home
     case search(query: String)
 
     var baseURL: String {
@@ -38,10 +38,10 @@ enum ThmanyahAPI: Endpoint {
 
     var queryParameters: [String: String]? {
         switch self {
-        case .home(let page):
-            return page > 1 ? ["page": "\(page)"] : nil
+        case .home:
+            return  nil
         case .search(let query):
-            return ["q": query]
+            return ["query": query]
         }
     }
 }

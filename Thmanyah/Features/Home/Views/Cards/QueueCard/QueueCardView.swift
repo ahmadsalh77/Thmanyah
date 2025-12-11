@@ -15,9 +15,13 @@ struct QueueCardView: View {
 
     var body: some View {
         HStack(alignment: .center, spacing: 16) {
+
+
             // Left side - Text content
             VStack(alignment: .leading, spacing: 8) {
                 // Title
+                Spacer()
+
                 Text(mainContent?.name ?? "")
                     .appFont(.bodyLarge)
                     .foregroundColor(.white)
@@ -28,15 +32,8 @@ struct QueueCardView: View {
                     if let duration = mainContent?.duration {
                         Text(duration.formattedDuration())
                             .appFont(.caption)
-                            .foregroundColor(.gray)
+                            .foregroundColor(.white)
                     }
-
-                    Text("•")
-                        .foregroundColor(.gray)
-
-                    Text("قبل 5 ساعات")
-                        .appFont(.caption)
-                        .foregroundColor(.gray)
                 }
 
                 Spacer()
@@ -45,9 +42,9 @@ struct QueueCardView: View {
                 Button(action: {}) {
                     Circle()
                         .fill(Color.white)
-                        .frame(width: 50, height: 50)
+                        .frame(width: 44, height: 44)
                         .overlay(
-                            Image(systemName: "play.fill")
+                            Image(systemName: AppIcons.play)
                                 .foregroundColor(.black)
                                 .font(.title3)
                         )
@@ -63,26 +60,6 @@ struct QueueCardView: View {
         .clipShape(RoundedRectangle(cornerRadius: 16))
         .padding(.horizontal)
 
-    }
-}
-
-// MARK: - Stacked Images
-struct StackedImagesView: View {
-    let images: [String?]
-
-    var body: some View {
-        ZStack {
-            ForEach(Array(images.prefix(4).enumerated()), id: \.offset) { index, url in
-                CachedAsyncImage(url: url, size: 80, cornerRadius: 12)
-                    .overlay(
-                        RoundedRectangle(cornerRadius: 12)
-                            .stroke(Color.black.opacity(0.3), lineWidth: 2)
-                    )
-                    .offset(x: CGFloat(index) * 25)
-                    .zIndex(Double(images.count - index))
-            }
-        }
-        .frame(width: 160, height: 100)
     }
 }
 

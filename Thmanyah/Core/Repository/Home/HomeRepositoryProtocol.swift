@@ -8,5 +8,5 @@
 import Foundation
 
 protocol HomeRepositoryProtocol {
-    func fetchSections(page: Int) async throws -> HomeResponse
+    func fetchSections() async throws -> HomeResponse
 }

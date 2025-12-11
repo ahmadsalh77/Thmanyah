@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		78A4AAFE2EEB1B230003F7F2 /* SOLUTION.md in Resources */ = {isa = PBXBuildFile; fileRef = 78A4AAFD2EEB1B230003F7F2 /* SOLUTION.md */; };
+		78A4AB002EEB1BDB0003F7F2 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 78A4AAFF2EEB1BDB0003F7F2 /* README.md */; };
+		78A4AB022EEB1C300003F7F2 /* SOLUTION_DOCUMENTATION.md in Resources */ = {isa = PBXBuildFile; fileRef = 78A4AB012EEB1C300003F7F2 /* SOLUTION_DOCUMENTATION.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		78A83F1C2EE8805C00543E0A /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,14 +30,43 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		781ADC4D2EEB009A00FF708F /* Thmanyah.xctestplan */ = {isa = PBXFileReference; lastKnownFileType = text; path = Thmanyah.xctestplan; sourceTree = "<group>"; };
+		78A4AAFD2EEB1B230003F7F2 /* SOLUTION.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = SOLUTION.md; sourceTree = "<group>"; };
+		78A4AAFF2EEB1BDB0003F7F2 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		78A4AB012EEB1C300003F7F2 /* SOLUTION_DOCUMENTATION.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = SOLUTION_DOCUMENTATION.md; sourceTree = "<group>"; };
 		78A83F0E2EE8805900543E0A /* Thmanyah.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Thmanyah.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		78A83F1B2EE8805C00543E0A /* ThmanyahTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ThmanyahTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		78A83F252EE8805C00543E0A /* ThmanyahUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ThmanyahUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		78A4AAF72EEB0D490003F7F2 /* Exceptions for "ThmanyahUITests" folder in "Thmanyah" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Helpers/AccessibilityIdentifiers.swift,
+			);
+			target = 78A83F0D2EE8805900543E0A /* Thmanyah */;
+		};
+		78A4AB0D2EEB1DBF0003F7F2 /* Exceptions for "Thmanyah" folder in "Thmanyah" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 78A83F0D2EE8805900543E0A /* Thmanyah */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		78A4AB0A2EEB1DA10003F7F2 /* Screenshots */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Screenshots;
+			sourceTree = "<group>";
+		};
 		78A83F102EE8805900543E0A /* Thmanyah */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				78A4AB0D2EEB1DBF0003F7F2 /* Exceptions for "Thmanyah" folder in "Thmanyah" target */,
+			);
 			path = Thmanyah;
 			sourceTree = "<group>";
 		};
@@ -42,6 +77,9 @@
 		};
 		78A83F282EE8805C00543E0A /* ThmanyahUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				78A4AAF72EEB0D490003F7F2 /* Exceptions for "ThmanyahUITests" folder in "Thmanyah" target */,
+			);
 			path = ThmanyahUITests;
 			sourceTree = "<group>";
 		};
@@ -75,6 +113,11 @@
 		78A83F052EE8805900543E0A = {
 			isa = PBXGroup;
 			children = (
+				78A4AAFF2EEB1BDB0003F7F2 /* README.md */,
+				78A4AAFD2EEB1B230003F7F2 /* SOLUTION.md */,
+				78A4AB012EEB1C300003F7F2 /* SOLUTION_DOCUMENTATION.md */,
+				781ADC4D2EEB009A00FF708F /* Thmanyah.xctestplan */,
+				78A4AB0A2EEB1DA10003F7F2 /* Screenshots */,
 				78A83F102EE8805900543E0A /* Thmanyah */,
 				78A83F1E2EE8805C00543E0A /* ThmanyahTests */,
 				78A83F282EE8805C00543E0A /* ThmanyahUITests */,
@@ -108,6 +151,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
+				78A4AB0A2EEB1DA10003F7F2 /* Screenshots */,
 				78A83F102EE8805900543E0A /* Thmanyah */,
 			);
 			name = Thmanyah;
@@ -212,6 +256,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				78A4AB002EEB1BDB0003F7F2 /* README.md in Resources */,
+				78A4AAFE2EEB1B230003F7F2 /* SOLUTION.md in Resources */,
+				78A4AB022EEB1C300003F7F2 /* SOLUTION_DOCUMENTATION.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -329,6 +376,7 @@
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
 			name = Debug;
@@ -386,6 +434,7 @@
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -400,11 +449,13 @@
 				DEVELOPMENT_TEAM = DZPDU2NG5L;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Thmanyah/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Thmanyah;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -432,11 +483,13 @@
 				DEVELOPMENT_TEAM = DZPDU2NG5L;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Thmanyah/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Thmanyah;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

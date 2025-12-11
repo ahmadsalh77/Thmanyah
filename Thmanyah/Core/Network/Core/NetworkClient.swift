@@ -20,7 +20,6 @@ final class NetworkClient: NetworkClientProtocol {
     init(session: URLSessionProtocol = URLSession.shared, decoder: JSONDecoder = JSONDecoder()) {
         self.session = session
         self.decoder = decoder
-        self.decoder.keyDecodingStrategy = .convertFromSnakeCase
     }
 
     // MARK: - Public Methods
@@ -116,9 +115,12 @@ final class NetworkClient: NetworkClientProtocol {
             let statusEmoji = (200...299).contains(httpResponse.statusCode) ? "✅" : "❌"
             print("\(statusEmoji) Status: \(httpResponse.statusCode)")
         }
-        if let jsonString = String(data: data, encoding: .utf8) {
-            let preview = jsonString.prefix(500)
-            print("📥 Response: \(preview)\(jsonString.count > 500 ? "..." : "")")
+
+        // Pretty print JSON
+        if let json = try? JSONSerialization.jsonObject(with: data),
+           let prettyData = try? JSONSerialization.data(withJSONObject: json, options: .prettyPrinted),
+           let prettyString = String(data: prettyData, encoding: .utf8) {
+            print("📥 Response:\n\(prettyString)")
         }
     }
     #endif
