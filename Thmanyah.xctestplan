@@ -1,0 +1,38 @@
+{
+  "configurations" : [
+    {
+      "id" : "BB92EA39-B453-4B9E-9887-F285A42EBA17",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "performanceAntipatternCheckerEnabled" : true,
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:Thmanyah.xcodeproj",
+      "identifier" : "78A83F0D2EE8805900543E0A",
+      "name" : "Thmanyah"
+    }
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:Thmanyah.xcodeproj",
+        "identifier" : "78A83F1A2EE8805C00543E0A",
+        "name" : "ThmanyahTests"
+      }
+    },
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:Thmanyah.xcodeproj",
+        "identifier" : "78A83F242EE8805C00543E0A",
+        "name" : "ThmanyahUITests"
+      }
+    }
+  ],
+  "version" : 1
+}
